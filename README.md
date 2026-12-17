@@ -6,6 +6,12 @@ https://docs.google.com/spreadsheets/d/1xDqe5Ms85I5aapY7dcH9hZSisjrabVbkXWgWOXCf
 
 ---
 
+## At a Glance
+
+*Scenario Outcomes (Base / Upside / Downside)*
+
+![img](assets/RTX_Scenarios%20.png)
+
 ## Business Question
 How resilient is RTX’s valuation and financial profile if interest rates remain elevated and defense-sector cost pressures persist?
 
@@ -120,8 +126,6 @@ The full underlying model is maintained in Google Sheets.*
 ### Valuation Sensitivity (Rates & Cost Pressure)
 ![RTX Sensitivity](assets/RTX%20Sensitivity.png)
 
-### Scenario Outcomes (Base / Upside / Downside)
-![img](assets/RTX_Scenarios%20.png)
 
 
 
