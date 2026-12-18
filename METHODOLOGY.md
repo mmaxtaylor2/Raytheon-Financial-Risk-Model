@@ -102,4 +102,4 @@ The full underlying model is maintained in Google Sheets.*
 ![RTX Sensitivity](assets/RTX%20Sensitivity.png)
 
 ### Scenario Outcomes (Base / Upside / Downside)
-![img](assets/RTX_Scenarios%20.png)
+![img](assets/RTX_Scenarios.png)
