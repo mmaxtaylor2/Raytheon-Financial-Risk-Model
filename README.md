@@ -1,8 +1,6 @@
 # Raytheon (RTX) Valuation and Rate Risk
 
-**Skills:** Google Sheets · DCF valuation · WACC · sensitivity tables · Python (pandas, yfinance, matplotlib) · peer benchmarking
-
-**Keywords:** DCF valuation · Financial modeling · Sensitivity analysis · Comparable company analysis · WACC
+**Skills:** Google Sheets · DCF valuation · WACC · sensitivity tables · Python (pandas, yfinance, matplotlib) · peer benchmarking · financial modeling · comparable company analysis
 
 I wanted to see what you have to believe to justify RTX's share price after its big run. I built a 5-year DCF with WACC and terminal growth sensitivities in Google Sheets, and used Python to benchmark RTX against Lockheed, Northrop, General Dynamics and the ITA defense ETF.
 
