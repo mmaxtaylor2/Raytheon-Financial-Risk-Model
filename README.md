@@ -26,7 +26,7 @@ python scripts/rtx_comps_table.py   # peer multiples
 python scripts/rtx_charts.py        # charts
 ```
 
-**Notes:** the DCF itself lives in the Google Sheet. `models/` holds a separate Python program-finance example (NPV/IRR against a hurdle rate). Full framework and screenshots: [METHODOLOGY.md](METHODOLOGY.md).
+**Notes:** the valuation date is December 30, 2025, using trailing-twelve-month inputs through Q3 2025. Year 1 free cash flow ($6.5B) sits below the $7.9B RTX later reported for 2025 and its 2026 guidance of $8.25–8.75B, so the forecast leans conservative. The DCF itself lives in the Google Sheet. `models/` holds a separate Python program-finance example (NPV/IRR against a hurdle rate). Full framework and screenshots: [METHODOLOGY.md](METHODOLOGY.md).
 
 ## Pipeline
 
