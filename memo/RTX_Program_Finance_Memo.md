@@ -4,8 +4,8 @@ Prepared By: Max Taylor
 Project Type: Capital Markets & Program Finance Hybrid Analysis
 Objective: Determine whether RTX is currently overvalued, undervalued, or fairly priced relative to internal cash flow drivers, sector benchmarks, and risk-adjusted assumptions.
 1. Executive Summary
-RTX trades well above what my base-case DCF supports: about $80 a share against a $184 price.
-Even the most generous sensitivity case (6% WACC, 3% terminal growth) reaches only about $160, so the price assumes stronger growth, wider margins or a lower discount rate than my assumptions.
+RTX trades well above what my base-case DCF supports: about $84 a share against a $184 price.
+Even the most generous sensitivity case (5.8% WACC, 3% terminal growth) reaches only about $173, so the price assumes stronger growth, wider margins or a lower discount rate than my assumptions.
 Recommendation: Priced above base-case fundamentals
 Status: Does not screen as undervalued
 2. Analytical Approach
@@ -19,7 +19,7 @@ This structure simulates the decision framework used in capital markets and defe
 3. Key Findings
 Base Case – Price Not Supported by Base Assumptions
 Metric	Result
-Implied price	About $80 vs. $184 market price
+Implied price	About $84 vs. $184 market price
 IRR	Exceeds hurdle; not asymmetric
 Margin Outlook	Stable but not expanding without execution improvement
 Upside Case – Dependent on Internal Improvement
@@ -42,7 +42,7 @@ ITA (ETF)	—	—	—	Sector Baseline
 Conclusion: RTX carries the highest multiple in the group, backed by the fastest 5-year revenue growth.
 5. Decision Framework
 Realistically, RTX is:
-Priced above what base-case cash flows support (about $80 vs. $184)
+Priced above what base-case cash flows support (about $84 vs. $184)
 Backed by strong growth and backlog, which is what the premium multiple reflects
 Dependent on margin expansion or a lower discount rate to justify today's price
 A capital allocator would likely classify this as:

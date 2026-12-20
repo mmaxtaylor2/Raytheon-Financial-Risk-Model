@@ -66,8 +66,8 @@ Assumptions are intentionally conservative to test **valuation durability**, not
 ---
 
 ## Key Findings
-- My base-case DCF (6.98% WACC, 1.5% terminal growth) gives about $80 a share against a $184 price
-- Even the most generous cell in the sensitivity table (6% WACC, 3% terminal growth) reaches only about $160, so the market price assumes more growth, wider margins or a lower discount rate than any case I modeled
+- My base-case DCF (6.83% WACC, 1.5% terminal growth) gives about $84 a share against a $184 price
+- Even the most generous cell in the sensitivity table (5.8% WACC, 3% terminal growth) reaches only about $173, so the market price assumes more growth, wider margins or a lower discount rate than any case I modeled
 - RTX trades at the richest EV/EBITDA multiple in the peer group (19.6x vs. 14.8–18.1x) after nearly tripling since the end of 2020
 - Downside risk grows if cost pressure and high rates persist together
 
@@ -99,7 +99,9 @@ The full underlying model is maintained in Google Sheets.*
 ![Overview](assets/1.png)
 
 ### Valuation Sensitivity (Rates & Cost Pressure)
-![RTX Sensitivity](assets/RTX%20Sensitivity.png)
+![DCF bridge](assets/rtx_dcf_bridge.png)
+
+![Sensitivity](assets/rtx_sensitivity.png)
 
 ### Scenario Outcomes (Base / Upside / Downside)
-![img](assets/RTX_Scenarios.png)
+

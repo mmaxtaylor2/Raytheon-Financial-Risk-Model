@@ -11,8 +11,12 @@ I wanted to see what you have to believe to justify RTX's share price after its 
 **What I found**
 - **RTX nearly tripled (2.9x) from the end of 2020 to the end of 2025,** ahead of General Dynamics (2.6x), Northrop (2.0x) and Lockheed (1.6x)
 - **It trades at the richest multiple in the group:** 19.6x EV/EBITDA vs. 14.8–18.1x for the peers
-- **My base-case DCF gives about $80 a share against a $184 price.** Even the most generous cell in the sensitivity table (6% WACC, 3% terminal growth) only reaches about $160
+- **My base-case DCF gives about $84 a share against a $184 price.** Even the most generous cell in the sensitivity table (5.8% WACC, 3% terminal growth) only reaches about $173
 - So the price assumes faster growth, wider margins or a lower discount rate than my base case. Valuation moves far more with WACC and terminal growth than with revenue growth
+
+![DCF bridge](assets/rtx_dcf_bridge.png)
+
+![Sensitivity](assets/rtx_sensitivity.png)
 
 **Run it:**
 ```bash
