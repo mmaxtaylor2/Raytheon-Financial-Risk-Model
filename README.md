@@ -2,6 +2,8 @@
 
 **Skills:** Google Sheets · DCF valuation · WACC · sensitivity tables · Python (pandas, yfinance, matplotlib) · peer benchmarking
 
+**Keywords:** DCF valuation · Financial modeling · Sensitivity analysis · Comparable company analysis · WACC
+
 I wanted to see what you have to believe to justify RTX's share price after its big run. I built a 5-year DCF with WACC and terminal growth sensitivities in Google Sheets, and used Python to benchmark RTX against Lockheed, Northrop, General Dynamics and the ITA defense ETF.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1xDqe5Ms85I5aapY7dcH9hZSisjrabVbkXWgWOXCfNg4/edit?usp=sharing)
