@@ -1,32 +1,37 @@
-# Raytheon Financial Risk & Resilience Analysis
+# Raytheon (RTX) Valuation and Rate Risk
 
-Tests how much rate and cost pressure RTX's valuation can absorb, using a DCF with WACC and margin stress tests plus a Python peer benchmark.
+**Skills:** Google Sheets · DCF valuation · WACC · sensitivity tables · Python (pandas, yfinance, matplotlib) · peer benchmarking
+
+I wanted to see what you have to believe to justify RTX's share price after its big run. I built a 5-year DCF with WACC and terminal growth sensitivities in Google Sheets, and used Python to benchmark RTX against Lockheed, Northrop, General Dynamics and the ITA defense ETF.
 
 **Model (Google Sheets, view only):** [open the model](https://docs.google.com/spreadsheets/d/1xDqe5Ms85I5aapY7dcH9hZSisjrabVbkXWgWOXCfNg4/edit?usp=sharing)
 
 ![RTX vs. defense peers](charts/rtx_vs_peers.png)
 
-## Results
+**What I found**
+- **RTX nearly tripled (2.9x) from the end of 2020 to the end of 2025,** ahead of General Dynamics (2.6x), Northrop (2.0x) and Lockheed (1.6x)
+- **It trades at the richest multiple in the group:** 19.6x EV/EBITDA vs. 14.8–18.1x for the peers
+- **My base-case DCF gives about $80 a share against a $184 price.** Even the most generous cell in the sensitivity table (6% WACC, 3% terminal growth) only reaches about $160
+- So the price assumes faster growth, wider margins or a lower discount rate than my base case. Valuation moves far more with WACC and terminal growth than with revenue growth
 
-- **RTX roughly tripled** from 2021 to late 2025, ahead of Lockheed, Northrop and General Dynamics
-- It trades at the **richest multiple in the peer set** (19.6x EV/EBITDA vs. 14.8–18.1x)
-- **Base case:** fair value is close to the current price. Upside needs margin expansion or a lower discount rate
-- **Downside:** shows up when cost pressure and high rates persist together
-- **Bottom line:** valuation is more sensitive to rates and cost structure than to revenue growth
-
-## How It Works
-
-- **Google Sheets:** DCF with WACC sensitivity, cost-escalation stress tests, base/upside/downside scenarios
-- **Python:** pulls price and peer data (RTX, LMT, GD, NOC, ITA), normalizes multiples, and builds the benchmark charts
-
-## Files
-
-```
-memo/        executive summary
-scripts/     market data pulls and peer benchmarking
-charts/      generated peer charts
-models/      valuation logic
-assets/      model screenshots
+**Run it:**
+```bash
+pip install -r requirements.txt
+python scripts/rtx_data_pull.py     # prices and peer data
+python scripts/rtx_comps_table.py   # peer multiples
+python scripts/rtx_charts.py        # charts
 ```
 
-Full framework, assumptions and screenshots: [METHODOLOGY.md](METHODOLOGY.md)
+**Notes:** the DCF itself lives in the Google Sheet. `models/` holds a separate Python program-finance example (NPV/IRR against a hurdle rate). Full framework and screenshots: [METHODOLOGY.md](METHODOLOGY.md).
+
+## Pipeline
+
+```mermaid
+flowchart LR
+    S0["Yahoo Finance + 10-K<br/>price, debt, margins"]
+    S1["WACC<br/>CAPM + cost of debt"]
+    S2["5-year DCF<br/>FCFF + terminal value"]
+    S3["Sensitivity grid<br/>WACC × growth"]
+    S4["Peer comps<br/>EV/EBITDA, price index"]
+    S0 --> S1 --> S2 --> S3 --> S4
+```
